@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cracking the Brain’s Dynamic Code | Research Press Release</title>
+  <!- Load Tailwind CSS ->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!- Load Google Fonts: Merriweather (classic serif for authoritative headlines) & Inter (clean sans-serif for body) ->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            : {
+              navy: '#FFFFFF',
+              blue: '#FFFFFF',
+              slate: '#FFFFFF',
+              light: '#FFFFFF',
+              border: '#FFFFFF',
+              accent: '#FFFFFF'
+            }
+          },
+          fontFamily: {
+            serif: ['Merriweather', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-white-800 font-sans antialiased selection:bg-navy selection:text-white">
+
+  <!- (TBD) Top University Header & Navigation Bar ->
+  <header class="bg-navy text-white border-b-4 border-blue sticky top-0 z-50 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-4 gap-3">
+        <!- Wordmark Placeholder ->
+        <div class="flex items-center space-x-3">
+          <div class="w-9 h-9 rounded bg-white/10 border border-white/25 flex items-center justify-center font-serif font-bold text-sm tracking-wider">
+            UC
+          </div>
+          <div>
+            <p class="font-serif font-bold text-white sm:text-lg tracking-wide leading-tight">
+            </p>
+            <p class="text-[11px] uppercase tracking-widest text-white-300">
+              [TBD: University News Header / Office of Communications]
+            </p>
+          </div>
+        </div>
+
+        <!- Stub Navigation Placeholder ->
+        <nav aria-label="Placeholder Navigation" class="flex flex-wrap items-center gap-2 sm:gap-5 text-xs sm:text-sm font-medium text-white-200">
+          <a href="#" class="hover:text-white hover:underline transition-colors py-1 px-2 rounded hover:bg-white/10">[TBD: News]</a>
+          <a href="#" class="hover:text-white hover:underline transition-colors py-1 px-2 rounded hover:bg-white/10">[TBD: Research]</a>
+          <a href="#" class="hover:text-white hover:underline transition-colors py-1 px-2 rounded hover:bg-white/10">[TBD: Experts]</a>
+          <a href="#" class="hover:text-white hover:underline transition-colors py-1 px-2 rounded bg-white/10 border border-white/20">[TBD: Media Kit]</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!- Main Content Container ->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+    <!- Article Header / Kicker / Headline ->
+    <div class="max-w-4xl border-b border-border pb-8 mb-8 sm:mb-10">
+      <div class="inline-flex flex-wrap items-center gap-2 mb-4">
+        <span class="bg-navy text-white text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded">
+          For Immediate Release
+        </span>
+        <span class="text-xs font-semibold uppercase tracking-widest text-white px-2 py-1">
+          Neuroscience &amp; Neural Engineering
+        </span>
+      </div>
+
+      <h1 class="font-serif font-white text-3xl sm:text-4xl lg:text-5xl text-white leading-tight tracking-tight mb-5">
+        Cracking the Brain’s Dynamic Code: New Framework Tracks Shifting Neural Conversations in Real Time
+      </h1>
+
+      <p class="font-serif text-lg sm:text-xl text-white-600 leading-relaxed mb-6">
+        Published in the <em>Journal of Neural Engineering</em>, Dr. Ian Stevenson and colleagues introduce interpretable parametric models that predict nonstationary spike-spike correlations—opening new frontiers for adaptive brain-machine interfaces and circuit neuroscience.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-white-500 pt-2">
+        <div class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          <span>April 2026</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path>
+            <circle cx="12" cy="9" r="2.5"></circle>
+          </svg>
+          <span>Storrs, Conn.</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span><em>Journal of Neural Engineering</em></span>
+        </div>
+      </div>
+    </div>
+
+    <!- Two-Column Layout: Press Release Body + Sidebar ->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+      <!- Left Column: Main Press Release Copy ->
+      <article class="lg:col-span-8 space-y-6 text-white sm:text-[17px] leading-relaxed text-white-700">
+
+        <!- Lead Paragraph with Dateline ->
+        <p class="text-lg text-white-800 leading-relaxed">
+          <strong class="font-bold text-white tracking-wide">STORRS, Conn. —</strong>
+          Every thought, movement, and sensation depends on the coordinated firing of vast networks of neurons. Yet one of neuroscience’s most persistent challenges has been capturing how these neural conversations change from one moment to the next. Now, researchers have introduced a rigorous, interpretable modeling framework that predicts those shifting correlations directly from local field potentials (LFPs), setting a new benchmark for studying dynamic brain circuits and engineering adaptive neural decoders.
+        </p>
+
+        <!- Featured Visual Placeholder ->
+        <figure class="my-8 rounded-lg overflow-hidden border border-border bg-light shadow-sm">
+          <img
+            src="https://placehold.co/960x480/000E2F/FFFFFF?text=%5BTBD%3A+High-Res+Conceptual+Figure%3A+LFPs+Predicting+Nonstationary+Spike-Spike+Correlations%5D"
+            alt="Placeholder illustration for parametric models predicting nonstationary spike-spike correlations from local field potentials"
+            class="w-full h-auto object-cover"
+            onerror="this.src='https://placehold.co/960x480/0E4C92/FFFFFF?text=Figure+Placeholder+(TBD)'"
+          />
+          <figcaption class="px-4 py-3 text-xs sm:text-sm text-white-600 border-t border-border bg-slate-50">
+            <strong class="text-white">Figure (TBD):</strong> Conceptual overview illustrating how parametric models link specific local field potential (LFP) channels and frequency bands to shifting spike-spike correlations across time. <em>Credit: Statistical Neuroscience Lab, University of .</em>
+          </figcaption>
+        </figure>
+
+        <!- Section 1: The Core Problem ->
+        <section class="space-y-4">
+          <h2 class="font-serif font-bold text-2xl text-white pt-2 border-b border-slate-200 pb-2">
+            The Challenge of a Constantly Shifting Brain
+          </h2>
+          <p>
+            For decades, neuroscientists have relied on spike-spike correlations—measures of how closely two neurons fire together—to infer functional connectivity, decode sensory and motor processing, and distinguish healthy circuit behavior from dysfunction.
+          </p>
+          <p>
+            However, real biological brain activity is fundamentally <strong>nonstationary</strong>. Both individual spiking patterns and the surrounding local field potentials fluctuate continuously across behavioral states, attention, and time. Traditional time-averaged analyses smooth over these variations, leaving researchers blind to the rapid, moment-to-moment coordination that underlies real-world cognition and behavior.
+          </p>
+        </section>
+
+        <!- Section 2: The Breakthrough ->
+        <section class="space-y-4">
+          <h2 class="font-serif font-bold text-2xl text-white pt-2 border-b border-slate-200 pb-2">
+            An Interpretable Parametric Breakthrough
+          </h2>
+          <p>
+            Published in the April 2026 issue of the <em>Journal of Neural Engineering</em>, Dr. Ian H. Stevenson of Statistical Neuroscience Lab, together with co-authors, tackles this problem head-on. The team introduces a family of flexible, interpretable <strong>parametric models</strong>—encompassing both indirect and direct model-based approaches—that predict spike-spike correlations using a compact set of LFP-based predictors, such as specific recording channels and frequency bands.
+          </p>
+          <p>
+            Unlike opaque “black-box” machine learning techniques that sacrifice mechanistic insight for predictive power, these parametric formulations make explicit which spectral and spatial features of the LFP drive correlated spiking between neuron pairs.
+          </p>
+        </section>
+
+        <!- Placeholder Quote Box from Dr. Ian Stevenson ->
+        <blockquote class="my-8 bg-light border-l-4 border-navy rounded-r-lg p-6 sm:p-8 shadow-sm">
+          <svg class="w-8 h-8 text-white/25 mb-2" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+          </svg>
+          <p class="font-serif italic text-lg sm:text-xl text-white leading-relaxed mb-4">
+            “[TBD: Optional quote from Dr. Ian Stevenson highlighting the significance of tracking dynamic neural correlations in real time.]”
+          </p>
+          <footer class="text-sm text-white-600 font-medium">
+            — <strong class="text-white">Dr. Ian H. Stevenson</strong>, Statistical Neuroscience Lab, University of 
+          </footer>
+        </blockquote>
+
+        <!- Section 3: Validation & Key Findings ->
+        <section class="space-y-4">
+          <h2 class="font-serif font-bold text-2xl text-white pt-2 border-b border-slate-200 pb-2">
+            Validated Across Simulations and Large-Scale Recordings
+          </h2>
+          <p>
+            To establish rigorous performance benchmarks, the  team evaluated their parametric framework in controlled simulations and validated it on large-scale, multi-electrode experimental recordings—including cortical and hippocampal datasets from the Allen Institute for Brain Science.
+          </p>
+          <p>
+            In single time windows, the parametric models matched the predictive accuracy of prior nonparametric approaches while directly revealing the underlying LFP features responsible for correlated firing. Even more crucially, across sequential time windows, the models successfully tracked shifting spike-spike correlations—demonstrating that nonstationary changes in neural coordination are at least partially predictable even under models assuming fixed spike-field relationships.
+          </p>
+        </section>
+
+        <!- Section 4: Impact & Why Researchers Should Cite / Adopt ->
+        <section class="space-y-4">
+          <h2 class="font-serif font-bold text-2xl text-white pt-2 border-b border-slate-200 pb-2">
+            Paving the Way for Next-Generation Brain-Machine Interfaces
+          </h2>
+          <p>
+            The implications extend well beyond foundational electrophysiology. Because spike-spike correlations are increasingly used as informative features to decode external variables—such as movement trajectories or sensory states—from neural populations, accurately anticipating how those correlations drift over time is essential for maintaining reliable decoder performance.
+          </p>
+          <p>
+            By delivering a transparent, statistically grounded, and experimentally validated toolkit, the study directly paves the way for more accurate adaptive decoders and next-generation brain-machine interfaces (BMIs). For computational neuroscientists, systems electrophysiologists, and neural engineers modeling circuit dynamics or building real-time decoders, this paper establishes an indispensable, foundational benchmark that future studies will build upon and cite.
+          </p>
+        </section>
+
+        <!- About the Study / Media Contact Footer Card ->
+        <section class="mt-10 pt-8 border-t-2 border-navy/15 space-y-6">
+          <div class="bg-slate-50 border border-border rounded-lg p-6">
+            <h3 class="font-serif font-bold text-lg text-white mb-2">
+              About the Study
+            </h3>
+            <p class="text-sm text-white-600 leading-relaxed">
+              The paper, <em>“Parametric models for predicting nonstationary spike-spike correlations with local field potentials,”</em>
+            </p>
+            <p class="text-xs text-white-500 mt-3 italic">
+              [TBD: Grant/funding acknowledgments and institutional affiliation details.]
+            </p>
+          </div>
+
+          <div class="bg-light border border-border rounded-lg p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 class="font-serif font-bold text-white text-white mb-1">
+                Media Contact
+              </h3>
+              <p class="text-sm text-white-600">
+                [TBD: Press Officer Name], Communications
+              </p>
+              <p class="text-sm text-white-500">
+                Email: <a href="mailto:TBD@.edu" class="text-white	 hover:underline">[TBD: email@.edu]</a> &nbsp;|&nbsp; Phone: [TBD: (860) 486-XXXX]
+              </p>
+            </div>
+            <div class="text-xs font-bold uppercase tracking-widest text-white-400">
+              ###
+            </div>
+          </div>
+        </section>
+
+      </article>
+
+      <!- Right Column: Structured Sidebar ->
+      <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+
+        <!- Card 1: Publication Details ->
+        <div class="bg-white border border-border rounded-lg shadow-sm overflow-hidden">
+          <div class="bg-navy text-white px-5 py-3.5">
+            <h2 class="font-serif font-bold text-sm uppercase tracking-wider">
+              Publication Details
+            </h2>
+          </div>
+          <div class="p-5 space-y-4 text-sm">
+            <div>
+              <span class="block text-xs font-semibold uppercase tracking-wider text-white-500 mb-0.5">Journal</span>
+              <span class="font-medium text-white"><em>Journal of Neural Engineering</em></span>
+            </div>
+            <div>
+              <span class="block text-xs font-semibold uppercase tracking-wider text-white-500 mb-0.5">Publication Date</span>
+              <span class="font-medium text-white-800">April 2026</span>
+            </div>
+            <div>
+              
+            </div>
+            <div>
+              
+            </div>
+          </div>
+        </div>
+
+        <!- Card 2: Cite This Work ->
+        <div class="bg-light border border-border rounded-lg shadow-sm p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h2 class="font-serif font-bold text-sm uppercase tracking-wider text-white">
+              Cite This Work
+            </h2>
+            <span class="text-[11px] font-semibold text-white	 bg-blue-50 border border-blue-200 px-2 py-0.5 rounded">
+              Recommended
+            </span>
+          </div>
+
+          <div id="citation-text" class="bg-white border border-slate-300 rounded p-3.5 text-xs font-mono text-white-700 leading-relaxed mb-3 select-all">
+          </div>
+
+          <button
+            id="copy-citation-btn"
+            type="button"
+            onclick="copyCitation()"
+            class="w-full flex items-center justify-center gap-2 bg-navy hover:bg-blue text-white font-semibold text-sm py-2.5 px-4 rounded transition-colors cursor-pointer shadow-sm"
+          >
+            <svg id="copy-icon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copy-btn-label">Copy Citation</span>
+          </button>
+
+          <!- Non-intrusive inline feedback message ->
+          <p id="copy-feedback" class="hidden text-xs text-emerald-700 font-medium text-center mt-2">
+            Citation copied to clipboard!
+          </p>
+        </div>
+
+        <!- Card 3: Stub Links to Other Resources ->
+        <div class="bg-white border border-border rounded-lg shadow-sm p-5">
+          <h2 class="font-serif font-bold text-sm uppercase tracking-wider text-white mb-3 pb-2 border-b border-slate-100">
+            Related Resources
+          </h2>
+          <ul class="space-y-2.5 text-sm">
+            <li>
+              <a href="#" class="group flex items-start gap-2.5 text-white	 hover:text-white transition-colors py-1">
+                <span class="mt-0.5 text-white-400 group-hover:text-white	">→</span>
+                <span class="font-medium group-hover:underline">Read the Full Paper (DOI)</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="group flex items-start gap-2.5 text-white	 hover:text-white transition-colors py-1">
+                <span class="mt-0.5 text-white-400 group-hover:text-white	">→</span>
+                <span class="font-medium group-hover:underline">bioRxiv Preprint</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="group flex items-start gap-2.5 text-white	 hover:text-white transition-colors py-1">
+                <span class="mt-0.5 text-white-400 group-hover:text-white	">→</span>
+                <span class="font-medium group-hover:underline">Statistical Neuroscience Lab</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="group flex items-start gap-2.5 text-white	 hover:text-white transition-colors py-1">
+                <span class="mt-0.5 text-white-400 group-hover:text-white	">→</span>
+                <span class="font-medium group-hover:underline">Download High-Res Figures (TBD)</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="group flex items-start gap-2.5 text-white	 hover:text-white transition-colors py-1">
+                <span class="mt-0.5 text-white-400 group-hover:text-white	">→</span>
+                <span class="font-medium group-hover:underline">Faculty Profile: Dr. Ian Stevenson (TBD)</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="group flex items-start gap-2.5 text-white	 hover:text-white transition-colors py-1">
+                <span class="mt-0.5 text-white-400 group-hover:text-white	">→</span>
+                <span class="font-medium group-hover:underline">Related Brain-Computer Interface News (TBD)</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <!- (TBD) University Footer ->
+  <footer class="bg-navy text-white-300 mt-16 border-t-4 border-blue">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+        <div>
+          <p class="font-serif font-bold text-white text-white mb-2">
+            University of 
+          </p>
+          <p class="text-white-400 leading-relaxed">
+            [TBD: University Press Office Footer / Storrs,  06269]
+          </p>
+        </div>
+        <div>
+          <p class="font-semibold text-white uppercase tracking-wider text-xs mb-3">
+            Media Inquiries
+          </p>
+          <ul class="space-y-1.5 text-white-400">
+            <li><a href="#" class="hover:text-white hover:underline">[TBD: Press Office Contact]</a></li>
+            <li><a href="#" class="hover:text-white hover:underline">[TBD: Expert Directory]</a></li>
+            <li><a href="#" class="hover:text-white hover:underline">[TBD: Accessibility &amp; Privacy]</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold text-white uppercase tracking-wider text-xs mb-3">
+            Connect
+          </p>
+          <div class="flex flex-wrap gap-3 text-xs">
+            <a href="#" class="px-3 py-1.5 rounded bg-white/10 hover:bg-white/20 text-white transition-colors">[TBD: X / Twitter]</a>
+            <a href="#" class="px-3 py-1.5 rounded bg-white/10 hover:bg-white/20 text-white transition-colors">[TBD: LinkedIn]</a>
+            <a href="#" class="px-3 py-1.5 rounded bg-white/10 hover:bg-white/20 text-white transition-colors">[TBD: Bluesky]</a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 mt-8 pt-6 text-xs text-white-400 flex flex-col sm:flex-row justify-between gap-2">
+        <p>[TBD: &copy; 2026 All Rights Reserved.]</p>
+        <p>[TBD: Equal Opportunity Statement / Disclaimers]</p>
+      </div>
+    </div>
+  </footer>
+
+  <!- Interactive Script for Copying Citation (Iframe-Safe via execCommand) ->
+  <script>
+    function copyCitation() {
+      const citationEl = document.getElementById('citation-text');
+      const btnLabel = document.getElementById('copy-btn-label');
+      const feedbackEl = document.getElementById('copy-feedback');
+
+      if (!citationEl) return;
+
+      const textToCopy = citationEl.innerText.trim();
+
+      try {
+        const tempTextarea = document.createElement('textarea');
+        tempTextarea.value = textToCopy;
+        tempTextarea.setAttribute('readonly', '');
+        tempTextarea.style.position = 'absolute';
+        tempTextarea.style.left = '-9999px';
+        document.body.appendChild(tempTextarea);
+
+        tempTextarea.select();
+        tempTextarea.setSelectionRange(0, tempTextarea.value.length);
+        const successful = document.execCommand('copy');
+        document.body.removeChild(tempTextarea);
+
+        if (successful) {
+          btnLabel.textContent = 'Copied!';
+          feedbackEl.classList.remove('hidden');
+          setTimeout(() => {
+            btnLabel.textContent = 'Copy Citation';
+            feedbackEl.classList.add('hidden');
+          }, 2600);
+        }
+      } catch (err) {
+        console.error('Failed to copy citation:', err);
+        btnLabel.textContent = 'Select & Copy';
+        setTimeout(() => {
+          btnLabel.textContent = 'Copy Citation';
+        }, 2600);
+      }
+    }
+  </script>
+</body>
+</html>
